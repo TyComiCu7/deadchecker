@@ -223,14 +223,6 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
         </linearGradient>
       </defs>
       <path fill="url(#bloodGrad)" d="M0,0 L900,0 L900,6 C875,6 868,14 862,14 C856,14 850,5 832,5 C812,5 808,22 802,22 C796,22 792,6 765,6 C735,6 728,12 710,12 C692,12 686,4 655,4 C630,4 624,26 618,26 C612,26 607,6 580,6 C550,6 544,15 526,15 C508,15 502,5 470,5 C446,5 442,30 436,30 C430,30 426,6 398,6 C366,6 360,13 340,13 C320,13 314,5 282,5 C258,5 253,24 247,24 C241,24 236,6 206,6 C176,6 168,14 148,14 C128,14 122,5 94,5 C74,5 69,20 63,20 C57,20 52,6 24,6 C10,6 4,4 0,4 Z"/>
-      <path class="stream-anim" d="M245,20 C244,26 245,30 247,30 C249,30 250,26 249,20 Z" fill="#ff1e38"/>
-      <path class="stream-anim s2" d="M434,25 C433,31 434,35 436,35 C438,35 439,31 438,25 Z" fill="#ff1e38"/>
-      <path class="stream-anim s3" d="M616,22 C615,28 616,32 618,32 C620,32 621,28 620,22 Z" fill="#ff1e38"/>
-      <path class="stream-anim s4" d="M800,19 C799,24 800,28 802,28 C804,28 805,24 804,19 Z" fill="#ff1e38"/>
-      <circle class="ping-top" cx="247" cy="27" r="3" fill="#ff1e38"/>
-      <circle class="ping-top p2" cx="436" cy="30" r="3.4" fill="#ff1e38"/>
-      <circle class="ping-top p3" cx="618" cy="28" r="2.9" fill="#ff1e38"/>
-      <circle class="ping-top p4" cx="802" cy="25" r="2.7" fill="#ff1e38"/>
     </svg>
   </div>
 
@@ -255,30 +247,17 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
           <rect x="9" y="11" width="3" height="2" fill="#ffffff"/>
         </svg>
       </div>
-
       <svg class="splat-sprite" viewBox="0 0 22 7" shape-rendering="crispEdges">
         <rect x="3" y="4" width="16" height="2" fill="#990911"/>
         <rect x="1" y="5" width="20" height="2" fill="#e0111e"/>
         <rect x="5" y="3" width="12" height="2" fill="#ff1e38"/>
         <rect x="8" y="2" width="6" height="1" fill="#ff4d63"/>
-        <rect x="2" y="3" width="2" height="1" fill="#ff1e38"/>
-        <rect x="18" y="3" width="2" height="1" fill="#e0111e"/>
-        <rect x="6" y="1" width="1" height="1" fill="#ff1e38"/>
-        <rect x="14" y="1" width="1" height="1" fill="#ff1e38"/>
-        <rect x="10" y="0" width="2" height="1" fill="#ff4d63"/>
       </svg>
-
       <div class="hammer-arm">
         <svg class="hammer-sprite" viewBox="0 0 24 22" shape-rendering="crispEdges">
           <rect x="1" y="6" width="9" height="6" fill="#6b7280"/>
-          <rect x="2" y="7" width="7" height="2" fill="#9ca3af"/>
-          <rect x="0" y="7" width="1" height="4" fill="#4b5563"/>
-          <rect x="10" y="7" width="1" height="4" fill="#4b5563"/>
           <rect x="10" y="8" width="11" height="2" fill="#92400e"/>
-          <rect x="10" y="9" width="11" height="1" fill="#78350f"/>
           <rect x="16" y="6" width="5" height="6" fill="#f1c29b"/>
-          <rect x="17" y="7" width="3" height="1" fill="#d99b6c"/>
-          <rect x="17" y="9" width="3" height="1" fill="#d99b6c"/>
           <rect x="21" y="6" width="3" height="6" fill="#27272a"/>
         </svg>
       </div>
@@ -315,11 +294,9 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
               <rect x="6" y="5" width="2" height="1" fill="#ffd2a6"/>
               <rect x="8" y="4" width="1" height="2" fill="#78350f"/>
               <rect x="9" y="4" width="3" height="1" fill="#e5e7eb"/>
-              <rect x="9" y="5" width="2" height="1" fill="#9ca3af"/>
               <rect x="1" y="9" width="2" height="2" fill="#dc2626"/>
               <rect x="5" y="9" width="2" height="2" fill="#dc2626"/>
             </svg>
-
             <svg class="mini-sprite victim" viewBox="0 0 10 12" shape-rendering="crispEdges">
               <rect x="2" y="0" width="5" height="2" fill="#b65cff"/>
               <rect x="1" y="2" width="2" height="3" fill="#8b3dff"/>
@@ -347,6 +324,7 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
         <div class="api-slot">
           <label for="apiMode">MODO DE CHECK</label>
           <select id="apiMode">
+            <option value="vbv">CHECKER VBV / 3DS</option>
             <option value="cc">CHECKER CC</option>
             <option value="zero">ZERO AUTH</option>
           </select>
@@ -360,17 +338,15 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
       <div class="status rejected"><span class="light"></span><span class="status-label">REPROVADAS</span><span class="count" id="rejectedCount">00</span></div>
     </section>
     <section class="lists">
-      <div class="list-box"><div class="list-head purple">● LISTA DE APROVADAS</div><ul id="approvedList"><li class="empty">resultado puta</li></ul></div>
-      <div class="list-box"><div class="list-head red">● LISTA DE REPROVADAS</div><ul id="rejectedList"><li class="empty">resultado puta</li></ul></div>
+      <div class="list-box"><div class="list-head purple">● LISTA DE APROVADAS</div><ul id="approvedList"><li class="empty">resultado</li></ul></div>
+      <div class="list-box"><div class="list-head red">● LISTA DE REPROVADAS</div><ul id="rejectedList"><li class="empty">resultado</li></ul></div>
     </section>
   </div>
 
   <div class="tab-content" id="contentGen">
     <section class="paste-box">
       <div class="section-title"><span class="purple-light"></span>GERADOR POR MATRIZ (LUHN)</div>
-
       <input type="text" id="genMatriz" class="key-input" placeholder="MATRIZ (Ex: 511122xxxxxxxxxx|12|2028 ou 453201xxxxxx|05|27)" autocomplete="off">
-
       <div class="gen-row-2">
         <input type="number" id="genQtd" class="key-input" placeholder="QTD (Max 50)" value="10" min="1" max="50">
         <div class="cvv-toggle" role="group" aria-label="Modo de CVV">
@@ -378,25 +354,20 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
           <button type="button" class="cvv-opt-btn" id="btnCvvAuto">CVV AUTOMÁTICO</button>
         </div>
       </div>
-
       <div id="cvvManualWrap" style="margin-bottom:12px;">
-        <input type="text" id="genCvv" class="key-input" style="margin-bottom:0;" placeholder="CVV (Ex: 123 ou 1234)" maxlength="4" value="123">
+        <input type="text" id="genCvv" class="key-input" style="margin-bottom:0;" placeholder="CVV" maxlength="4" value="123">
       </div>
-
       <div class="cvv-toggle" role="group" aria-label="Modo de Data">
         <button type="button" class="cvv-opt-btn active" id="btnDataManual">DATA MANUAL</button>
         <button type="button" class="cvv-opt-btn" id="btnDataAuto">DATA AUTOMÁTICA</button>
       </div>
-
       <div id="dataManualWrap" style="margin-bottom:12px; display:grid; grid-template-columns:1fr 1fr; gap:10px;">
         <input type="text" id="genMes" class="key-input" placeholder="MÊS" maxlength="2" value="12" style="margin-bottom:0;">
         <input type="text" id="genAno" class="key-input" placeholder="ANO" maxlength="4" value="2030" style="margin-bottom:0;">
       </div>
-
       <div class="control-keys" style="grid-template-columns:1fr;margin-bottom:10px;">
         <button type="button" class="key-btn start-key" id="btnGenCards">GERAR CARTÕES</button>
       </div>
-
       <div class="textarea-wrap">
         <textarea id="genResult" placeholder="Cartões gerados vão aparecer aqui..."></textarea>
       </div>
@@ -409,7 +380,6 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     <section class="admin-area" id="adminArea">
       <div class="rule"></div>
       <div class="section-title"><span class="purple-light"></span>GERENCIAR KEYS</div>
-      
       <div class="gen-row-2" style="grid-template-columns: 1fr; margin-bottom: 10px;">
         <button type="button" class="key-btn start-key" id="btnCreateKey1D">GERAR KEY DE 1 DIA</button>
         <button type="button" class="key-btn start-key" id="btnCreateKey3D">GERAR KEY DE 3 DIAS</button>
@@ -417,24 +387,19 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
         <button type="button" class="key-btn start-key" id="btnCreateKey30D">GERAR KEY DE 30 DIAS</button>
       </div>
       <p class="gate-msg ok" id="adminMsg"></p>
-
       <div class="list-box" style="margin-top:12px">
         <div class="list-head purple">● KEYS ATIVAS</div>
         <ul id="tempKeyList"><li class="empty">carregando...</li></ul>
       </div>
-
       <div class="rule"></div>
       <div class="section-title"><span class="purple-light"></span>BROADCAST NO TELEGRAM</div>
-
       <div class="textarea-wrap" style="margin-bottom:10px;">
-        <textarea id="broadcastMsg" placeholder="Digite a mensagem que vai ser enviada pro canal... (aceita HTML: <b>, <i>, <code>, <a href=''>)" style="min-height:120px; padding-bottom:13px;"></textarea>
+        <textarea id="broadcastMsg" placeholder="Digite a mensagem que vai ser enviada pro canal..." style="min-height:120px; padding-bottom:13px;"></textarea>
       </div>
-
       <div class="gen-row-2" style="grid-template-columns: 1fr 1fr;">
-        <input type="text" id="broadcastChatId" class="key-input" placeholder="CHAT ID DO CANAL (ex: -1005656144322)" value="-1005656144322">
+        <input type="text" id="broadcastChatId" class="key-input" placeholder="CHAT ID" value="-1005656144322">
         <button type="button" class="key-btn start-key" id="btnBroadcast">ENVIAR PARA O CANAL</button>
       </div>
-
       <p class="gate-msg ok" id="broadcastStatus"></p>
     </section>
   </div>
@@ -446,20 +411,7 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
         <rect x="3" y="1" width="4" height="3" fill="#ffd2a6"/>
         <rect x="6" y="2" width="1" height="1" fill="#111"/>
         <rect x="3" y="4" width="4" height="4" fill="#b65cff"/>
-        <rect x="7" y="5" width="2" height="1" fill="#ffd2a6"/>
         <rect x="3" y="8" width="4" height="2" fill="#1e293b"/>
-        <rect x="2" y="10" width="2" height="2" fill="#eee"/>
-        <rect x="6" y="10" width="2" height="2" fill="#eee"/>
-      </svg>
-      <svg class="kid girl" viewBox="0 0 10 12" shape-rendering="crispEdges">
-        <rect x="2" y="0" width="5" height="2" fill="#9333ea"/>
-        <rect x="1" y="2" width="2" height="3" fill="#9333ea"/>
-        <rect x="3" y="1" width="4" height="3" fill="#ffd2a6"/>
-        <rect x="6" y="2" width="1" height="1" fill="#111"/>
-        <rect x="3" y="4" width="4" height="3" fill="#ff1e38"/>
-        <rect x="2" y="7" width="6" height="2" fill="#ff5268"/>
-        <rect x="3" y="9" width="1" height="3" fill="#ffd2a6"/>
-        <rect x="6" y="9" width="1" height="3" fill="#ffd2a6"/>
       </svg>
     </div>
   </div>
@@ -467,14 +419,6 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
   <div class="blood-edge bottom" aria-hidden="true">
     <svg class="blood-svg" viewBox="0 0 900 48" preserveAspectRatio="none">
       <path fill="url(#bloodGrad)" d="M18,0 L882,0 L882,4 C850,4 844,18 838,18 C832,18 826,4 795,4 C760,4 755,11 735,11 C715,11 708,3 676,3 C650,3 644,25 638,25 C632,25 626,4 596,4 C560,4 552,12 530,12 C508,12 500,3 466,3 C442,3 436,28 430,28 C424,28 418,4 388,4 C350,4 344,11 322,11 C300,11 292,3 258,3 C232,3 226,22 220,22 C214,22 208,4 176,4 C140,4 134,12 112,12 C90,12 82,3 52,3 C34,3 26,4 18,4 Z"/>
-      <path class="stream-anim s2" d="M218,19 C217,24 218,28 220,28 C222,28 223,24 222,19 Z" fill="#ff1e38"/>
-      <path class="stream-anim" d="M428,24 C427,30 428,34 430,34 C432,34 433,30 432,24 Z" fill="#ff1e38"/>
-      <path class="stream-anim s4" d="M636,21 C635,26 636,30 638,30 C640,30 641,26 640,21 Z" fill="#ff1e38"/>
-      <path class="stream-anim s3" d="M836,15 C835,20 836,24 838,24 C840,24 841,20 840,15 Z" fill="#ff1e38"/>
-      <circle class="ping-bottom p2" cx="220" cy="26" r="2.9" fill="#ff1e38"/>
-      <circle class="ping-bottom" cx="430" cy="30" r="3.4" fill="#ff1e38"/>
-      <circle class="ping-bottom p4" cx="638" cy="27" r="3" fill="#ff1e38"/>
-      <circle class="ping-bottom p3" cx="838" cy="22" r="2.7" fill="#ff1e38"/>
     </svg>
   </div>
 </main>
@@ -496,11 +440,7 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
   const keysCollection = collection(db, "keys");
-
-  const ADMINS = [
-    { key: "TYCOMICU7", pass: "8428600" }
-  ];
-
+  const ADMINS = [{ key: "TYCOMICU7", pass: "8428600" }];
   const STORAGE_AUTH = 'mah_auth_v2';
   const gateEl = document.getElementById('keyGate');
   const keyInput = document.getElementById('keyInput');
@@ -510,7 +450,7 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
   const btnResetKey = document.getElementById('btnResetKey');
   const btnLockPanel = document.getElementById('btnLockPanel');
   const userLabel = document.getElementById('userLabel');
-  
+
   function setGateMessage(text, ok = false) {
     gateMsg.textContent = text;
     gateMsg.className = ok ? 'gate-msg ok' : 'gate-msg';
@@ -521,13 +461,8 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     const pass = keyPass.value.trim();
     if (!user) { setGateMessage('DIGITE UMA KEY!'); return; }
     setGateMessage('VERIFICANDO...', true);
-
     const isAdmin = ADMINS.find(a => a.key === user && a.pass === pass);
-    if (isAdmin) {
-        unlockPanel(user, true);
-        return;
-    }
-
+    if (isAdmin) { unlockPanel(user, true); return; }
     try {
       const q = query(keysCollection, where("name", "==", user));
       const querySnapshot = await getDocs(q);
@@ -556,12 +491,11 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
   function applySession(session) {
     if (!session) return;
     userLabel.textContent = session.user + (session.isAdmin ? ' // ADMIN' : ' // TEMP');
-    
-    if (session.isAdmin) { 
-        document.getElementById('tabAdminBtn').style.display = 'block'; 
-        renderTempKeys(); 
-    } else { 
-        document.getElementById('tabAdminBtn').style.display = 'none'; 
+    if (session.isAdmin) {
+      document.getElementById('tabAdminBtn').style.display = 'block';
+      renderTempKeys();
+    } else {
+      document.getElementById('tabAdminBtn').style.display = 'none';
     }
   }
 
@@ -583,64 +517,36 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     const sessionJson = localStorage.getItem(STORAGE_AUTH);
     if (!sessionJson) return;
     try {
-        const session = JSON.parse(sessionJson);
-        if (session.isAdmin) return;
-
-        const q = query(keysCollection, where("name", "==", session.user));
-        const snap = await getDocs(q);
-        
-        let valid = false;
-        snap.forEach((doc) => {
-            if (doc.data().expires > Date.now()) valid = true;
-        });
-
-        if (!valid) {
-            alert("Sua KEY foi revogada ou expirou. O painel será bloqueado.");
-            lockPanel();
-        }
+      const session = JSON.parse(sessionJson);
+      if (session.isAdmin) return;
+      const q = query(keysCollection, where("name", "==", session.user));
+      const snap = await getDocs(q);
+      let valid = false;
+      snap.forEach((doc) => { if (doc.data().expires > Date.now()) valid = true; });
+      if (!valid) { alert("Sua KEY foi revogada ou expirou."); lockPanel(); }
     } catch (e) {}
   }, 30000);
 
   async function generateKey(days, prefix) {
     const adminMsg = document.getElementById('adminMsg');
     adminMsg.textContent = 'CRIANDO...'; adminMsg.className = 'gate-msg';
-
     try {
-        const q = query(keysCollection);
-        const snap = await getDocs(q);
-        
-        let maxNumber = 0;
-        snap.forEach((doc) => {
-            const name = doc.data().name;
-            if (name.startsWith(prefix)) {
-                const parts = name.split('-N');
-                if (parts.length > 1) {
-                    const num = parseInt(parts[1]);
-                    if (num > maxNumber) maxNumber = num;
-                }
-            }
-        });
-
-        const newNumber = maxNumber + 1;
-        const newKeyName = `${prefix}-N${newNumber}`;
-
-        const entry = { 
-            name: newKeyName, 
-            expires: Date.now() + (days * 24 * 60 * 60 * 1000), 
-            created: Date.now() 
-        };
-        
-        await addDoc(keysCollection, entry);
-        
-        adminMsg.textContent = `KEY GERADA: ${newKeyName}`; 
-        adminMsg.className = 'gate-msg ok';
-        
-        renderTempKeys();
-
-    } catch (e) {
-        adminMsg.textContent = 'ERRO AO CRIAR KEY.'; 
-        adminMsg.className = 'gate-msg';
-    }
+      const q = query(keysCollection);
+      const snap = await getDocs(q);
+      let maxNumber = 0;
+      snap.forEach((doc) => {
+        const name = doc.data().name;
+        if (name.startsWith(prefix)) {
+          const parts = name.split('-N');
+          if (parts.length > 1) { const num = parseInt(parts[1]); if (num > maxNumber) maxNumber = num; }
+        }
+      });
+      const newNumber = maxNumber + 1;
+      const newKeyName = `${prefix}-N${newNumber}`;
+      await addDoc(keysCollection, { name: newKeyName, expires: Date.now() + (days * 24 * 60 * 60 * 1000), created: Date.now() });
+      adminMsg.textContent = `KEY GERADA: ${newKeyName}`; adminMsg.className = 'gate-msg ok';
+      renderTempKeys();
+    } catch (e) { adminMsg.textContent = 'ERRO AO CRIAR KEY.'; adminMsg.className = 'gate-msg'; }
   }
 
   document.getElementById('btnCreateKey1D').addEventListener('click', () => generateKey(1, 'DEAD-1D'));
@@ -658,7 +564,6 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
       querySnapshot.forEach((d) => { if (d.data().expires > now) list.push({ id: d.id, ...d.data() }); });
       ul.replaceChildren();
       if (!list.length) { const li = document.createElement('li'); li.className = 'empty'; li.textContent = 'nenhuma key ativa'; ul.append(li); return; }
-      
       list.sort((a,b)=>a.expires-b.expires).forEach((t,i) => {
         const li = document.createElement('li');
         const dias = Math.ceil((t.expires - now) / 86400000);
@@ -673,9 +578,6 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     } catch (e) { ul.innerHTML = '<li class="empty">Erro ao buscar.</li>'; }
   }
 
-  // =========================================================
-  // BROADCAST NO TELEGRAM
-  // =========================================================
   const btnBroadcast = document.getElementById('btnBroadcast');
   const broadcastMsg = document.getElementById('broadcastMsg');
   const broadcastChatId = document.getElementById('broadcastChatId');
@@ -685,17 +587,11 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     const msg = broadcastMsg.value.trim();
     const chatId = broadcastChatId.value.trim();
     if (!msg) { broadcastStatus.textContent = 'DIGITE A MENSAGEM!'; return; }
-    if (!chatId) { broadcastStatus.textContent = 'DIGITE O CHAT ID DO CANAL!'; return; }
-
+    if (!chatId) { broadcastStatus.textContent = 'DIGITE O CHAT ID!'; return; }
     broadcastStatus.textContent = 'ENVIANDO...';
     broadcastStatus.className = 'gate-msg ok';
-
     try {
-      const resp = await fetch('enviar_canal.php', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ mensagem: msg, chat_id: chatId })
-      });
+      const resp = await fetch('enviar_canal.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ mensagem: msg, chat_id: chatId }) });
       const data = await resp.json();
       if (data.success) {
         broadcastStatus.textContent = '✅ MENSAGEM ENVIADA PARA O CANAL!';
@@ -705,10 +601,7 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
         broadcastStatus.textContent = '❌ ERRO: ' + (data.erro || 'Desconhecido');
         broadcastStatus.className = 'gate-msg';
       }
-    } catch (e) {
-      broadcastStatus.textContent = '❌ ERRO DE CONEXÃO';
-      broadcastStatus.className = 'gate-msg';
-    }
+    } catch (e) { broadcastStatus.textContent = '❌ ERRO DE CONEXÃO'; broadcastStatus.className = 'gate-msg'; }
   });
 
   const tabCheckBtn = document.getElementById('tabCheckBtn');
@@ -721,7 +614,6 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
   function activeTab(tab) {
     [tabCheckBtn, tabGenBtn, tabAdminBtn].forEach(t => t.classList.remove('active'));
     [contentCheck, contentGen, contentAdmin].forEach(c => c.classList.remove('active'));
-    
     if (tab === 'check') { tabCheckBtn.classList.add('active'); contentCheck.classList.add('active'); }
     if (tab === 'gen') { tabGenBtn.classList.add('active'); contentGen.classList.add('active'); }
     if (tab === 'admin') { tabAdminBtn.classList.add('active'); contentAdmin.classList.add('active'); }
@@ -735,39 +627,15 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
   const btnCvvManual = document.getElementById('btnCvvManual');
   const btnCvvAuto = document.getElementById('btnCvvAuto');
   const cvvManualWrap = document.getElementById('cvvManualWrap');
-
-  btnCvvManual.addEventListener('click', () => {
-    cvvAuto = false;
-    btnCvvManual.classList.add('active');
-    btnCvvAuto.classList.remove('active');
-    cvvManualWrap.style.display = 'block';
-  });
-
-  btnCvvAuto.addEventListener('click', () => {
-    cvvAuto = true;
-    btnCvvAuto.classList.add('active');
-    btnCvvManual.classList.remove('active');
-    cvvManualWrap.style.display = 'none';
-  });
+  btnCvvManual.addEventListener('click', () => { cvvAuto = false; btnCvvManual.classList.add('active'); btnCvvAuto.classList.remove('active'); cvvManualWrap.style.display = 'block'; });
+  btnCvvAuto.addEventListener('click', () => { cvvAuto = true; btnCvvAuto.classList.add('active'); btnCvvManual.classList.remove('active'); cvvManualWrap.style.display = 'none'; });
 
   let dataAuto = false;
   const btnDataManual = document.getElementById('btnDataManual');
   const btnDataAuto = document.getElementById('btnDataAuto');
   const dataManualWrap = document.getElementById('dataManualWrap');
-
-  btnDataManual.addEventListener('click', () => {
-    dataAuto = false;
-    btnDataManual.classList.add('active');
-    btnDataAuto.classList.remove('active');
-    dataManualWrap.style.display = 'grid';
-  });
-
-  btnDataAuto.addEventListener('click', () => {
-    dataAuto = true;
-    btnDataAuto.classList.add('active');
-    btnDataManual.classList.remove('active');
-    dataManualWrap.style.display = 'none';
-  });
+  btnDataManual.addEventListener('click', () => { dataAuto = false; btnDataManual.classList.add('active'); btnDataAuto.classList.remove('active'); dataManualWrap.style.display = 'grid'; });
+  btnDataAuto.addEventListener('click', () => { dataAuto = true; btnDataAuto.classList.add('active'); btnDataManual.classList.remove('active'); dataManualWrap.style.display = 'none'; });
 
   function calcularLuhn(parcial) {
     let soma = 0; let alternar = true;
@@ -779,14 +647,7 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     return (10 - (soma % 10)) % 10;
   }
 
-  function gerarCvvAuto() {
-    const tamanho = 3;
-    let code = '';
-    for (let i = 0; i < tamanho; i++) {
-      code += Math.floor(Math.random() * 10);
-    }
-    return code;
-  }
+  function gerarCvvAuto() { let code = ''; for (let i = 0; i < 3; i++) code += Math.floor(Math.random() * 10); return code; }
 
   document.getElementById('btnGenCards').addEventListener('click', () => {
     const matrizRaw = document.getElementById('genMatriz').value.trim();
@@ -794,21 +655,13 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     const cvvManual = document.getElementById('genCvv').value.replace(/\D/g, '');
     const mesManual = document.getElementById('genMes').value.replace(/\D/g, '').padStart(2, '0');
     const anoManual = document.getElementById('genAno').value.replace(/\D/g, '');
-
-    if (!matrizRaw) { alert("Digite a matriz (Ex: 511122xxxxxxxxxx)."); return; }
-    if (qtd > 50) { alert("Máximo de 50 cartões por vez."); return; }
-    if (!cvvAuto && cvvManual.length < 3) { alert("Digite um CVV manual de 3 dígitos."); return; }
-    if (!dataAuto && (mesManual === '00' || anoManual.length < 2)) { alert("Preencha a data manual corretamente."); return; }
-
+    if (!matrizRaw) { alert("Digite a matriz."); return; }
+    if (qtd > 50) { alert("Máximo de 50."); return; }
+    if (!cvvAuto && cvvManual.length < 3) { alert("CVV manual inválido."); return; }
+    if (!dataAuto && (mesManual === '00' || anoManual.length < 2)) { alert("Data manual inválida."); return; }
     const partesMatriz = matrizRaw.split('|');
     const mascara = (partesMatriz[0] || '').replace(/[^0-9xX]/g, '');
-
-    const digitosMascara = mascara.replace(/[xX]/g, '').length;
-    if (digitosMascara < 6 || mascara.length < 13) {
-      alert("A matriz precisa ter no mínimo 6 dígitos fixos e 13+ caracteres.");
-      return;
-    }
-
+    if (mascara.replace(/[xX]/g, '').length < 6 || mascara.length < 13) { alert("Matriz inválida."); return; }
     const resultados = [];
     for (let i = 0; i < qtd; i++) {
       let corpo = '';
@@ -816,22 +669,13 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
         const ch = mascara[j];
         corpo += (ch === 'x' || ch === 'X') ? String(Math.floor(Math.random() * 10)) : ch;
       }
-      const luhn = calcularLuhn(corpo);
-      const numeroFinal = corpo + luhn;
+      const numeroFinal = corpo + calcularLuhn(corpo);
       const cvvFinal = cvvAuto ? gerarCvvAuto() : cvvManual;
-      
       let mesFinal, anoFinal;
-      if (dataAuto) {
-        mesFinal = String(Math.floor(Math.random() * 12) + 1).padStart(2, '0');
-        anoFinal = String(Math.floor(Math.random() * 9) + 2025);
-      } else {
-        mesFinal = mesManual;
-        anoFinal = anoManual.length === 2 ? '20' + anoManual : anoManual;
-      }
-
+      if (dataAuto) { mesFinal = String(Math.floor(Math.random() * 12) + 1).padStart(2, '0'); anoFinal = String(Math.floor(Math.random() * 9) + 2025); }
+      else { mesFinal = mesManual; anoFinal = anoManual.length === 2 ? '20' + anoManual : anoManual; }
       resultados.push(`${numeroFinal}|${mesFinal}|${anoFinal}|${cvvFinal}`);
     }
-
     document.getElementById('genResult').value = resultados.join('\n');
   });
 
@@ -847,13 +691,14 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
   const listEl = document.getElementById('demoList');
 
   const ENDPOINT_MAP = {
+    vbv: 'vbv.php',
     cc: 'api.php',
     zero: 'zeroauth.php'
   };
 
   function renderCheck(data, id, count) {
     const ul = document.getElementById(id); ul.replaceChildren();
-    if (!data.length) { const li = document.createElement('li'); li.className = 'empty'; li.textContent = 'resultado puta'; ul.append(li); }
+    if (!data.length) { const li = document.createElement('li'); li.className = 'empty'; li.textContent = 'resultado'; ul.append(li); }
     data.forEach((name, i) => { const li = document.createElement('li'); li.textContent = String(i + 1).padStart(2, '0') + ' — ' + name; ul.append(li); });
     document.getElementById(count).textContent = String(data.length).padStart(2, '0');
   }
@@ -873,7 +718,6 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
     if (running) return;
     const text = listEl.value.trim();
     if (!text) { alert("Cole a lista de cartões primeiro."); return; }
-
     const endpoint = ENDPOINT_MAP[apiMode.value] || 'api.php';
     const linhas = text.split('\n').filter(l => l.trim().length > 0);
     running = true; paused = false; btnStart.classList.add('loading');
@@ -886,64 +730,42 @@ li{padding:9px 4px;border-bottom:1px solid #241533;color:#edd6ff;font-size:10px;
       while (paused) { await new Promise(r => setTimeout(r, 1000)); }
       const linha = linhas[i].trim();
       const partes = linha.split('|');
-
-      if (partes.length < 4) {
-        rejected.push(`${linha} -> ERRO DE FORMATO`);
-        renderCheck(rejected, 'rejectedList', 'rejectedCount'); continue;
-      }
-
-      const payload = { 
-        numero: partes[0].trim(), 
-        mes: partes[1].trim(), 
-        ano: partes[2].trim(), 
-        cvv: partes[3].trim()
-      };
-      
+      if (partes.length < 4) { rejected.push(`${linha} -> ERRO DE FORMATO`); renderCheck(rejected, 'rejectedList', 'rejectedCount'); continue; }
+      const payload = { numero: partes[0].trim(), mes: partes[1].trim(), ano: partes[2].trim(), cvv: partes[3].trim() };
       try {
-        const response = await fetch(endpoint, {
-          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
-        });
+        const response = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
         const data = await response.json();
-        
-        if (data.success) { 
-            approved.push(linha + " -> " + (data.mensagem || "APROVADA")); 
-            renderCheck(approved, 'approvedList', 'approvedCount'); 
-        }
-        else { 
-            let motivo = data.erro || "RECUSADA";
-            if (data.raw_payu) {
-                try {
-                    const p = JSON.parse(data.raw_payu);
-                    motivo += " -> " + (p.message || p.error?.message || data.raw_payu);
-                } catch(e) {
-                    motivo += " -> " + data.raw_payu;
-                }
-            } else if (data.detalhe) {
-                motivo += " -> " + data.detalhe;
-            } else if (data.motivo) {
-                motivo += " -> " + data.motivo;
-            }
+        if (data.success) {
+          approved.push(linha + " -> " + (data.mensagem || "APROVADA"));
+          renderCheck(approved, 'approvedList', 'approvedCount');
+        } else {
+          let motivo = data.erro || "RECUSADA";
+          if (data.raw_payu) {
+            try { const p = JSON.parse(data.raw_payu); motivo += " -> " + (p.message || p.error?.message || data.raw_payu); }
+            catch(e) { motivo += " -> " + data.raw_payu; }
+          } else if (data.detalhe) { motivo += " -> " + data.detalhe; }
+          else if (data.motivo) { motivo += " -> " + data.motivo; }
 
-            const low = motivo.toLowerCase();
-            if (low.includes('insufficient_funds') || low.includes('saldo insuficiente') || low.includes('sem saldo')) {
-                approved.push(linha + " -> Live 💸 | Sem Saldo (" + motivo + ")");
-                renderCheck(approved, 'approvedList', 'approvedCount');
-            } else if (low.includes('vbv') || low.includes('3ds') || low.includes('authentication_required') || low.includes('redirect')) {
-                approved.push(linha + " -> Live 🛡️ | VBV/3DS Exigido");
-                renderCheck(approved, 'approvedList', 'approvedCount');
-            } else {
-                rejected.push(linha + " -> " + motivo); 
-                renderCheck(rejected, 'rejectedList', 'rejectedCount'); 
-            }
+          const low = motivo.toLowerCase();
+          const veioDoVbv = apiMode.value === 'vbv';
+          const temDesafio = !!data.cred || !!data.tipo || low.includes('push') || low.includes('id_santander');
+
+          if (low.includes('insufficient_funds') || low.includes('saldo insuficiente') || low.includes('sem saldo')) {
+            approved.push(linha + " -> Live 💸 | Sem Saldo (" + motivo + ")");
+            renderCheck(approved, 'approvedList', 'approvedCount');
+          } else if (veioDoVbv && temDesafio) {
+            approved.push(linha + " -> Live 🛡️ | VBV/3DS (" + (data.tipo || 'DESAFIO') + ")");
+            renderCheck(approved, 'approvedList', 'approvedCount');
+          } else {
+            rejected.push(linha + " -> " + motivo);
+            renderCheck(rejected, 'rejectedList', 'rejectedCount');
+          }
         }
       } catch (err) {
         rejected.push(linha + " -> ERRO DE CONEXÃO");
         renderCheck(rejected, 'rejectedList', 'rejectedCount');
       }
-
-      if (i < linhas.length - 1 && running) {
-        await new Promise(r => setTimeout(r, Math.floor(Math.random() * 3000) + 3000));
-      }
+      if (i < linhas.length - 1 && running) { await new Promise(r => setTimeout(r, Math.floor(Math.random() * 3000) + 3000)); }
     }
     running = false; btnStart.classList.remove('loading');
   }
