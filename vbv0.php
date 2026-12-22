@@ -79,15 +79,7 @@ function pegar_ip() {
 }
 
 function pegar_token() {
-    $headers = array(
-        'User-Agent: ' . UA_MOB, 'Accept: */*', 'Accept-Language: pt-BR,pt;q=0.9',
-        'X-Requested-With: XMLHttpRequest', 'Origin: https://www.casavera.com.br', 'Save-Data: on',
-    );
-    list($h, $b) = http_req('https://www.casavera.com.br/checkout-v3/comp/pagamento/credito/cielo?pgto=1', array(
-        CURLOPT_HTTPHEADER => $headers,
-    ));
-    if (preg_match('/eyJ[A-Za-z0-9_.-]{100,}/', $b, $m)) return $m[0];
-    return null;
+    return "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6IjhSNnFHaldTcXBCOWpFa3hXVG16bW8wVFJQOCJ9.eyJjbGllbnRfbmFtZSI6IjI3ODAzNjY3MDdfM0RTIiwiY2xpZW50X2lkIjoiMTE1OWU3N2QtOWZmZC00YWRjLThlNTctOGI2Y2E2N2FkNjZlIiwic2NvcGVzIjoie1wiU2NvcGVcIjpcIjNEU0F1dGhlbnRpY2F0b3JcIixcIkNsYWltc1wiOlt7XCJOYW1lXCI6XCJNZXJjaGFudE5hbWVcIixcIlZhbHVlc1wiOltcIkNBU0EgVkVSQVwiXX0se1wiTmFtZVwiOlwiRXN0YWJsaXNobWVudENvZGVcIixcIlZhbHVlc1wiOltcIjI3ODAzNjY3MDdcIl19LHtcIk5hbWVcIjpcIk1DQ1wiLFwiVmFsdWVzXCI6W1wiNTY2MVwiXX0se1wiTmFtZVwiOlwiUmVmZXJlbmNlSWRcIixcIlZhbHVlc1wiOltcImQ3N2FhMzg4LTk2NzctNDE0OS1iMjViLTNmYWQzMzdkNGRlNVwiXX0se1wiTmFtZVwiOlwiSW50ZWdyYXRpb25WZXJzaW9uXCIsXCJWYWx1ZXNcIjpbXCJWMlwiXX1dfSIsImlzcyI6Imh0dHBzOi8vYXV0aC5icmFzcGFnLmNvbS5iciIsImF1ZCI6Ik1qWTRPV0ZsTURBdE5UWXlNeTAwTXpBeUxXSTVNV010WldRd1pHWXdZelUwWm1JNCIsImV4cCI6MTc5NzkxNjkxNywibmJmIjoxNzk3OTE1NzE3fQ.Rtaki-JJMAZ5sZLE2yben4ralOeDr6yusGHDojr1LAYZlu73ERnCRtWybGpnhdF1rdGYEAeRttmpMmgCFlqylfiPIYrUcKjrVyc4A_Fj3pjCcVLyieyfh-ksTxCWwP_rYwJORQFkbxTyatdb2erotfNkT6gPGWrqX_s3USzmAJmITBnDYRV5EmTmwxhIqFssMbHglkE1RG4HI7m4ILURNGPBxRkym_LDT5EVkm9AVH0Fz-v7YD1WDwSG5ByiYYb4mi9K8W9ccwsrwB1TBzqbhNrMZ0e1MGDvrR1EZKbplD-t0kZ4zX4PtgDpWinaNvJioSa9HE-NshBrhOH2fudF4g";
 }
 
 function init_3ds($token, $order_number) {
